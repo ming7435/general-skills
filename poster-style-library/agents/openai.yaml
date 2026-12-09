@@ -1,4 +1,4 @@
 interface:
   display_name: "海报风格库"
-  short_description: "调用已收录的海报样稿制作或修改完整海报，按用户指定的新样稿逐项增加风格"
-  default_prompt: "用 $poster-style-library 按系统风格制作一张上线海报。"
+  short_description: "制作、修改和验收中文海报，复用已有样稿并维护风格库"
+  default_prompt: "用 $poster-style-library 根据我的主题制作一张可直接发布的海报；优先复用我指定的风格，并检查文案、图片和导出结果。"

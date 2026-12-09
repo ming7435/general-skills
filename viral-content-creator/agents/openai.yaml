@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆款内容创作"
+  short_description: "拆解对标内容并原创制作短视频脚本和多平台文案"
+  default_prompt: "用 $viral-content-creator 为指定平台创作原创内容；如提供对标作品，先提炼可复用方法，再核对事实、原创性和长度。"
